@@ -23,6 +23,150 @@ body[data-theme="cosmic"] .date-chip,body[data-theme="cosmic"] .secondary,body[d
 body[data-theme="cosmic"] td,body[data-theme="neon"] td,body[data-theme="ember"] td{border-color:var(--line)}
 .greeting{font-size:18px!important}.points-chip{display:inline-flex;align-items:center;gap:6px;background:#fff7e6;border:1px solid #f3e3b9;color:#8b6723;padding:8px 12px;border-radius:30px;font-weight:800;font-size:12px}.reward-grid,.lesson-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.reward-card,.lesson-card{border:1px solid var(--line);border-radius:14px;padding:15px;background:var(--card)}.reward-card h4,.lesson-card h4{margin:0 0 6px;font-size:14px}.reward-card p,.lesson-card p{font-size:12px;color:var(--muted);line-height:1.55;margin:0 0 12px}.reward-card .secondary{width:100%}.theme-preview{height:112px;border-radius:11px;padding:10px;margin:0 0 12px;display:flex;gap:8px;overflow:hidden;border:1px solid #ffffff22}.theme-preview .preview-side{width:24%;border-radius:7px;background:var(--preview-nav)}.theme-preview .preview-main{flex:1;display:grid;grid-template-rows:18px 1fr 1fr;gap:7px}.theme-preview .preview-top{border-radius:5px;background:var(--preview-card)}.theme-preview .preview-stat{border-radius:6px;background:var(--preview-card);border-left:4px solid var(--preview-accent)}.theme-preview .preview-bar{height:7px;width:65%;border-radius:9px;background:var(--preview-accent);margin:8px}.theme-preview .preview-label{font-size:9px;color:var(--preview-text);font-weight:800}.theme-preview .preview-main small{font-size:8px;color:var(--preview-text)}.insight-stat{background:#f5f8fc;border-radius:12px;padding:13px}.insight-stat b{display:block;font-size:19px;margin-top:5px}.insight-stat small{color:var(--muted);font-size:11px}.bar-list{display:grid;gap:11px}.bar-line{display:grid;grid-template-columns:105px 1fr 75px;gap:9px;align-items:center;font-size:11px}.bar-track{height:9px;background:#edf1f5;border-radius:20px;overflow:hidden}.bar-track span{display:block;height:100%;background:var(--teal);border-radius:20px}.muted-note{font-size:11px;color:var(--muted);line-height:1.6}
 @media(max-width:520px){.reward-grid,.lesson-grid{grid-template-columns:1fr}.bar-line{grid-template-columns:85px 1fr 65px}}
+  
+/* MoneyWise responsive improvements */
+@media (max-width: 900px) {
+  .app {
+    grid-template-columns: 1fr;
+    min-width: 0;
+  }
+
+  .main {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .nav {
+    max-width: 100%;
+    scrollbar-width: thin;
+  }
+}
+
+@media (max-width: 520px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  .main {
+    padding: 16px 12px;
+  }
+
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .topbar h1 {
+    font-size: clamp(22px, 7vw, 28px);
+    overflow-wrap: anywhere;
+  }
+
+  .date-chip {
+    align-self: flex-start;
+  }
+
+  .welcome {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .welcome .primary {
+    width: 100%;
+    min-height: 46px;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .stat {
+    min-width: 0;
+    padding: 12px;
+  }
+
+  .stat strong {
+    font-size: clamp(17px, 5vw, 21px);
+    overflow-wrap: anywhere;
+  }
+
+  .stat-head {
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .panel {
+    min-width: 0;
+    padding: 14px;
+  }
+
+  .filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .form-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .full {
+    grid-column: auto;
+  }
+
+  .form-actions {
+    flex-wrap: wrap;
+  }
+
+  .form-actions button {
+    flex: 1;
+    min-height: 44px;
+  }
+
+  .nav button {
+    min-height: 42px;
+  }
+
+  .field input,
+  .field select,
+  .filters input,
+  .filters select {
+    min-height: 44px;
+    font-size: 16px;
+  }
+
+  .table-wrap {
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .modal {
+    width: 100%;
+    max-height: 85dvh;
+    overflow-y: auto;
+  }
+
+  .bar-line {
+    grid-template-columns: 75px minmax(0, 1fr) 60px;
+    gap: 6px;
+  }
+}
+
+@media (max-width: 380px) {
+  .stats {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .main {
+    padding: 14px 10px;
+  }
+}
+
 </style>
 </head>
 <body>
